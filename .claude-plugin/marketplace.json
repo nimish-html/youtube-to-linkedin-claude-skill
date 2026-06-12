@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "youtube-to-linkedin-marketplace",
+  "description": "Marketplace hosting the youtube-to-linkedin Claude Code plugin.",
+  "owner": {
+    "name": "Nimish Gahlot",
+    "url": "https://github.com/nimish-html"
+  },
+  "plugins": [
+    {
+      "name": "youtube-to-linkedin",
+      "description": "Turn a YouTube video into a scheduled, on-brand LinkedIn carousel post.",
+      "author": { "name": "Nimish Gahlot" },
+      "category": "productivity",
+      "keywords": ["youtube", "linkedin", "carousel", "social-media"],
+      "source": "./plugins/youtube-to-linkedin"
+    }
+  ]
+}

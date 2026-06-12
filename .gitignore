@@ -1,0 +1,22 @@
+# Secrets — never commit. Real config lives in ~/.config/youtube-to-linkedin/.env
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated carousel artifacts
+*.pdf
+slides/
+ytli-*/
+/tmp/ytli-*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

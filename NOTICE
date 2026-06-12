@@ -1,0 +1,18 @@
+youtube-to-linkedin-claude-skill
+Copyright (c) 2026 Nimish Gahlot — MIT License (see LICENSE)
+
+────────────────────────────────────────────────────────────────────────────
+Third-party components
+────────────────────────────────────────────────────────────────────────────
+
+Video ingestion scripts under
+  plugins/youtube-to-linkedin/skills/youtube-to-linkedin/scripts/watch/
+  (watch.py, download.py, frames.py, transcribe.py, whisper.py)
+are vendored and lightly adapted from the "watch" Claude skill.
+
+  Copyright (c) 2026 Bradley Bonanno
+  Licensed under the MIT License.
+  See: plugins/youtube-to-linkedin/skills/youtube-to-linkedin/scripts/watch/LICENSE
+
+Adaptation: the Whisper fallback's API-key lookup was extended to also read
+~/.config/youtube-to-linkedin/.env so users don't need a separate config file.

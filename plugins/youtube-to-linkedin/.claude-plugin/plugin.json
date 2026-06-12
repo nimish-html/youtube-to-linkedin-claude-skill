@@ -1,0 +1,14 @@
+{
+  "name": "youtube-to-linkedin",
+  "description": "Turn a YouTube video into a scheduled, on-brand LinkedIn carousel: extract frames + transcript, generate slides with gpt-image-2, build a PDF, and schedule via Buffer.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nimish Gahlot",
+    "url": "https://github.com/nimish-html"
+  },
+  "homepage": "https://github.com/nimish-html/youtube-to-linkedin-claude-skill",
+  "repository": "https://github.com/nimish-html/youtube-to-linkedin-claude-skill",
+  "license": "MIT",
+  "category": "productivity",
+  "keywords": ["youtube", "linkedin", "carousel", "social-media", "video", "gpt-image", "buffer"]
+}
